@@ -4,7 +4,7 @@ Usar algún servicio de cómputo en la nube que permita usar como sistema operat
 ## Cloud Computing:
 La definición de cloud computing es ofrecer servicios a través de la conectividad y gran escala de Internet. La computación en la nube democratiza el acceso a recursos de software de nivel internacional, pues es una aplicación de software que atiende a diversos clientes. 
 
-## Proceso para la creación de una cuenta en google cloud:
+## Proceso para la creación de una cuenta en Google cloud:
 
 
 
