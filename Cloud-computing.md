@@ -46,16 +46,16 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 # Carga y ejecución de los archivos:
 ## Actividad 1.1
 
-### Primeramente se ejecuta el programa de esta actividad para ver el tiempo que tarda en hacer el proceso total de la operación para obtener el 
+### Primeramente se ejecuta el programa de esta actividad para ver el tiempo que tarda en hacer el proceso total de la operación para obtener el cálculo de pi.
 ![Prueba terminal ](https://user-images.githubusercontent.com/100893800/203650430-f8102af5-c5f0-40bc-a45e-f09f279485dc.png)
 
-### text
+### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
 ![Carga de archivo](https://user-images.githubusercontent.com/100893800/203650548-2ab63342-f23d-4518-b15a-5452a0369ae8.png)
 
-### text
+### Mediante el comando "nano" verificamos que el archivo cargado es el que corresponde a la actividad deseada.
 ![Vista de archivo en Linux](https://user-images.githubusercontent.com/100893800/203650578-de0b4a6d-3c80-4d2f-8a86-1077d268e2fe.png)
 
-### text
+### Una vez cargado el archivo procedemos a ejecutarlo y vemos que la operación tomó 1.22 segundos en completarse en nuestra máquina virtual.
 ![Terminal Linux](https://user-images.githubusercontent.com/100893800/203650599-dca2ec9d-cf7a-47d5-8031-afb3c48c0dd0.png)
 
 ## Actividad 1.2
