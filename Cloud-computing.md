@@ -24,13 +24,13 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 
 ![Crear instancia](https://user-images.githubusercontent.com/100893800/203649702-c3b68980-89eb-4b30-8166-0b347851b627.png)
 
-### text
+### Posteriormente seleccionamos las características que mejor nos vengan.
 ![caracteristicas 1}](https://user-images.githubusercontent.com/100893800/203649788-3346f211-d064-450c-b44d-f0145bd9d248.png)
 
-### text
+### Se selecciona que el disco de arranque posea una distribución de Linux, en este caso se eligió una versión 18.04 LTS. 
 ![Disco de arranque](https://user-images.githubusercontent.com/100893800/203649818-0db8a4ca-84d9-4e70-9ab2-659ef693e98b.png)
 
-### text
+### Una vez listas las características damos clic en "Crear".
 ![crear caracteristicas](https://user-images.githubusercontent.com/100893800/203649869-e464b328-1d37-4b1d-9c1c-7c556e9d64f9.png)
 
 ### text
