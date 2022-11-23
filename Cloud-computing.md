@@ -16,11 +16,12 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ![Pagina de Google cloud](https://user-images.githubusercontent.com/100893800/203649420-504ef6e3-4565-469b-be81-d6783a0d4290.png)
 
 # Proceso para crear una computadora en la nube usando Google Cloud:
-### Para crear una computadora en la nube primeramente debemos de Crear una instancia de máquina virtual, para esto vamos a la barra lateral, dar y damos clic en "Compute Engine", y después se da clic en "Instancias de VM"
+### Para crear una computadora en la nube primeramente debemos de Crear una instancia de máquina virtual, para esto vamos a la barra lateral, damos clic en "Compute Engine", y después se da clic en "Instancias de VM".
 
 ![Instancia de maquina virtual](https://user-images.githubusercontent.com/100893800/203649661-7a254c69-ad9a-4c54-acc9-e8d8645cee13.png)
 
-### text
+### En la nueva página que nos aparece, damos clic en "Crear instancia".
+
 ![Crear instancia](https://user-images.githubusercontent.com/100893800/203649702-c3b68980-89eb-4b30-8166-0b347851b627.png)
 
 ### text
