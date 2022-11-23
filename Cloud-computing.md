@@ -78,17 +78,19 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 
 ## Actividad 2.1
 
-### Primeramente comenzamos ejecutando el archivo fuente en nuestro equipo principal para ver el tiempo que le toma a la computadora ejecutar este programa, dicho programa realiza el efecto espejo con 20 diferentes imágenes de más de 2000 pixeles por lado y además las muestra en blanco y negro.
+### Primeramente comenzamos ejecutando el archivo fuente en nuestro equipo principal para ver el tiempo que le toma a la computadora ejecutar este programa, dicho programa realiza el efecto espejo con 20 diferentes imágenes de más de 2000 pixeles por lado y además las muestra en blanco y negro. El tiempo total para las 20 imágenes fue de 209.074 segundos.
 ![Prueba en terminal ](https://user-images.githubusercontent.com/100893800/203650856-859e4c9d-ff9c-4dbd-bade-1d9bffc5e913.png)
 
-### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
+### Posteriormente procedemos a cargar las imágenes BMP utlizadas correspondientes, así como el archivo fuente dentro de nuestra computadora virtual.
 ![Carga de archivos correspondientes](https://user-images.githubusercontent.com/100893800/203650876-0366a015-d78d-4a11-a9be-6da78924f1ff.png)
 
 ### Mediante el comando "nano" verificamos que el archivo cargado es el que corresponde a la actividad deseada.
 ![Código en el entorno de Linux ](https://user-images.githubusercontent.com/100893800/203658108-37bb7ad3-3b65-488c-a8cf-64c125c9fe93.png)
 
-### text
+### Una vez cargado el archivo procedemos a ejecutarlo y vemos que el tiempo total para procesar las imágenes fue de 64.497 segundos.
+![Prueba en Linux](https://user-images.githubusercontent.com/100893800/203662305-53becdab-1f62-42b4-8ae9-c4d6cb0337ad.png)
 
+### Se utilizaron las mismas imágenes para ambas pruebas.
 
 ## Actividad 2.2
 
