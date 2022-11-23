@@ -7,13 +7,13 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 # Proceso para la creación de una cuenta en Google cloud:
 
 ![Inicio](https://user-images.githubusercontent.com/100893800/203648793-ca10ac73-4d1a-40bf-b976-b0edc1a4b74f.png)
-###text
+### text
 ![paso1](https://user-images.githubusercontent.com/100893800/203648897-8b1017ef-c52f-47dc-a534-cfe5b8667445.png)
-###text
+### text
 
-###text
+### text
 
-###text
+### text
 
 
 # Proceso para crear una computadora en la nube usando Google Cloud:
