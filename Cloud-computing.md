@@ -78,7 +78,7 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 
 ## Actividad 2.1
 
-### text
+### Primeramente comenzamos ejecutando el archivo fuente en nuestro equipo principal para ver el tiempo que le toma a la computadora ejecutar este programa, dicho programa realiza el efecto espejo con 20 diferentes imágenes de más de 2000 pixeles por lado y además las muestra en blanco y negro.
 ![Prueba en terminal ](https://user-images.githubusercontent.com/100893800/203650856-859e4c9d-ff9c-4dbd-bade-1d9bffc5e913.png)
 
 ### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
