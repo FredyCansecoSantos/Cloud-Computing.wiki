@@ -33,15 +33,15 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ### Una vez listas las características damos clic en "Crear".
 ![crear caracteristicas](https://user-images.githubusercontent.com/100893800/203649869-e464b328-1d37-4b1d-9c1c-7c556e9d64f9.png)
 
-### text
+### Como podemos observar en la siguiente imágen, nuestra instancia de mpaquina virtual estaría lista para usar.
 ![ssh](https://user-images.githubusercontent.com/100893800/203649971-3803f4dc-103c-474c-8a8d-3d09b1be5059.png)
 
-### text
+# Proceso para ejecutar la terminal e instalar GCC para compilar y ejecutar programas:
+### Primeramente damos clic en SSH y luego damos clic en "Abrir en la ventana del navegador"
 ![ssh 2](https://user-images.githubusercontent.com/100893800/203649997-55ca084c-3d00-4059-b6fd-92c768e0be60.png)
 
-### text
+### Una vez abierta la terminal utilizamos el comando "sudo apt-get install gcc" y "Y" cuando aparezca la opción para continuar con la instalación. Así ya tendríamos listo el compilador para programas escritos en lenguaje c, que además nos serviría para poder ejecutar archivos que contengan directivas de Open Mp.
 ![GCC install](https://user-images.githubusercontent.com/100893800/203650097-e40e2ee2-889c-4bb2-b6bb-3cac83123a27.png)
-### text
 
 # Carga y ejecución de los archivos:
 
