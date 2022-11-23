@@ -27,20 +27,20 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ### Posteriormente seleccionamos las características que mejor nos vengan.
 ![caracteristicas 1}](https://user-images.githubusercontent.com/100893800/203649788-3346f211-d064-450c-b44d-f0145bd9d248.png)
 
-### Se selecciona que el disco de arranque posea una distribución de Linux, en este caso se eligió una versión 18.04 LTS. 
+### Se selecciona que el disco de arranque posea una distribución de Linux, en este caso se eligió la versión 18.04 LTS de Ubuntu. 
 ![Disco de arranque](https://user-images.githubusercontent.com/100893800/203649818-0db8a4ca-84d9-4e70-9ab2-659ef693e98b.png)
 
 ### Una vez listas las características damos clic en "Crear".
 ![crear caracteristicas](https://user-images.githubusercontent.com/100893800/203649869-e464b328-1d37-4b1d-9c1c-7c556e9d64f9.png)
 
-### Como podemos observar en la siguiente imágen, nuestra instancia de mpaquina virtual estaría lista para usar.
+### Como podemos observar en la siguiente imágen, nuestra instancia de máquina virtual estaría lista para usar.
 ![ssh](https://user-images.githubusercontent.com/100893800/203649971-3803f4dc-103c-474c-8a8d-3d09b1be5059.png)
 
 # Proceso para ejecutar la terminal e instalar GCC para compilar y ejecutar programas:
 ### Primeramente damos clic en SSH y luego damos clic en "Abrir en otra ventana del navegador"
 ![ssh 2](https://user-images.githubusercontent.com/100893800/203649997-55ca084c-3d00-4059-b6fd-92c768e0be60.png)
 
-### Una vez abierta la terminal utilizamos el comando "sudo apt-get install gcc" y "Y" cuando aparezca la opción para continuar con la instalación. Así ya tendríamos listo el compilador para programas escritos en lenguaje c, que además nos serviría para poder ejecutar archivos que contengan directivas de Open Mp.
+### Una vez abierta la terminal utilizamos el comando "sudo apt-get install gcc" y "Y" cuando aparezca la opción para continuar con la instalación. Así ya tendríamos listo el compilador para programas escritos en lenguaje C, que además nos serviría para poder ejecutar archivos que contengan directivas de OpenMp.
 ![GCC install](https://user-images.githubusercontent.com/100893800/203650097-e40e2ee2-889c-4bb2-b6bb-3cac83123a27.png)
 
 # Carga y ejecución de los archivos:
@@ -84,6 +84,7 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ![Carga de archivos correspondientes](https://user-images.githubusercontent.com/100893800/203650876-0366a015-d78d-4a11-a9be-6da78924f1ff.png)
 
 ### text
+![Código en el entorno de Linux ](https://user-images.githubusercontent.com/100893800/203658108-37bb7ad3-3b65-488c-a8cf-64c125c9fe93.png)
 
 ### text
 
