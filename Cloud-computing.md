@@ -46,7 +46,7 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 # Carga y ejecución de los archivos:
 ## Actividad 1.1
 
-### Primeramente se ejecuta el programa de esta actividad para ver el tiempo que tarda en hacer el proceso total de la operación para obtener el cálculo de pi.
+### Primeramente se ejecuta el programa de esta actividad en nuestro equipo principal, esto para ver el tiempo que tarda en hacer el proceso total de la operación para obtener el cálculo de pi. El tiempo total fue de 0.96 segundos.
 ![Prueba terminal ](https://user-images.githubusercontent.com/100893800/203650430-f8102af5-c5f0-40bc-a45e-f09f279485dc.png)
 
 ### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
@@ -58,31 +58,33 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ### Una vez cargado el archivo procedemos a ejecutarlo y vemos que la operación tomó 1.22 segundos en completarse en nuestra máquina virtual.
 ![Terminal Linux](https://user-images.githubusercontent.com/100893800/203650599-dca2ec9d-cf7a-47d5-8031-afb3c48c0dd0.png)
 
+### Para ambas pruebas se utilizó un valor de paso igual a 1000000000 y un valor para los threads de 50. 
+
 ## Actividad 1.2
 
-### text
+### Primeramente se ejecuta el programa de esta actividad en nuestro equipo principal, esto para ver el tiempo que tarda en hacer el proceso total de la operación para obtener la solución numérica de una ecuación diferencial de primer orden en un rango determinado. El tiempo total fue de 0.062 segundos para la primera ecuación y 0.066 segundos para la segunda ecuación.
 ![Prueba termina l](https://user-images.githubusercontent.com/100893800/203650637-2123e0b7-194f-4c7e-9ea3-9f19ff208cc5.png)
 
-### text
+### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
 ![CArga del archivo ](https://user-images.githubusercontent.com/100893800/203650755-76b9b8c0-1ff4-432a-a2dd-65c74d56cc93.png)
 
-### text
+### Mediante el comando "nano" verificamos que el archivo cargado es el que corresponde a la actividad deseada.
 ![Prorgrama en el entorno de Linux](https://user-images.githubusercontent.com/100893800/203650776-1b410d34-f83e-4aea-bf83-44905692a15a.png)
 
-### text
-
+### Una vez cargado el archivo procedemos a ejecutarlo y vemos que el cálculo para la ecuación 1 le tomó 0.06385 segundos y para la ecuación 2 le tomó 0.08815 en completarse en nuestra máquina virtual.
 ![Prueba en Linux](https://user-images.githubusercontent.com/100893800/203650802-d9b29a44-d8bb-4a96-a5f4-ae814a735189.png)
 
+### Para ambas pruebas se utilizaron las mismas ecuaciones y un valor de 21500 para cada unos de los 6 threads utilizados.
 
 ## Actividad 2.1
 
 ### text
 ![Prueba en terminal ](https://user-images.githubusercontent.com/100893800/203650856-859e4c9d-ff9c-4dbd-bade-1d9bffc5e913.png)
 
-### text
+### Posteriormente procedemos a cargar el archivo correspondiente dentro de nuestra computadora virtual.
 ![Carga de archivos correspondientes](https://user-images.githubusercontent.com/100893800/203650876-0366a015-d78d-4a11-a9be-6da78924f1ff.png)
 
-### text
+### Mediante el comando "nano" verificamos que el archivo cargado es el que corresponde a la actividad deseada.
 ![Código en el entorno de Linux ](https://user-images.githubusercontent.com/100893800/203658108-37bb7ad3-3b65-488c-a8cf-64c125c9fe93.png)
 
 ### text
