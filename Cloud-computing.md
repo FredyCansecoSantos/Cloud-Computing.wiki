@@ -37,7 +37,7 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ![ssh](https://user-images.githubusercontent.com/100893800/203649971-3803f4dc-103c-474c-8a8d-3d09b1be5059.png)
 
 # Proceso para ejecutar la terminal e instalar GCC para compilar y ejecutar programas:
-### Primeramente damos clic en SSH y luego damos clic en "Abrir en la ventana del navegador"
+### Primeramente damos clic en SSH y luego damos clic en "Abrir en otra ventana del navegador"
 ![ssh 2](https://user-images.githubusercontent.com/100893800/203649997-55ca084c-3d00-4059-b6fd-92c768e0be60.png)
 
 ### Una vez abierta la terminal utilizamos el comando "sudo apt-get install gcc" y "Y" cuando aparezca la opción para continuar con la instalación. Así ya tendríamos listo el compilador para programas escritos en lenguaje c, que además nos serviría para poder ejecutar archivos que contengan directivas de Open Mp.
