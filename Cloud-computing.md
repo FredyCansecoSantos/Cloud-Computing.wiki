@@ -44,10 +44,9 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ![GCC install](https://user-images.githubusercontent.com/100893800/203650097-e40e2ee2-889c-4bb2-b6bb-3cac83123a27.png)
 
 # Carga y ejecución de los archivos:
-
 ## Actividad 1.1
 
-### text
+### Primeramente se ejecuta el programa de esta actividad para ver el tiempo que tarda en hacer el proceso total de la operación para obtener el 
 ![Prueba terminal ](https://user-images.githubusercontent.com/100893800/203650430-f8102af5-c5f0-40bc-a45e-f09f279485dc.png)
 
 ### text
@@ -99,5 +98,5 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 
 ### text
 
-### Conclusiones
+## Conclusiones
 
