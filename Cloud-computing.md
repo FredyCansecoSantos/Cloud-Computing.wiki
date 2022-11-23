@@ -14,3 +14,14 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 
 
 ## Carga y ejecución de los archivos:
+
+### Actividad 1.1
+
+### Actividad 1.2
+
+### Actividad 2.1
+
+### Actividad 2.2
+
+
+
