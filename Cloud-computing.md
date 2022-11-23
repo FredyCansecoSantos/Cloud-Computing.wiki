@@ -46,17 +46,54 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ## Actividad 1.1
 
 ### text
+![Prueba terminal ](https://user-images.githubusercontent.com/100893800/203650430-f8102af5-c5f0-40bc-a45e-f09f279485dc.png)
 
 ### text
+![Carga de archivo](https://user-images.githubusercontent.com/100893800/203650548-2ab63342-f23d-4518-b15a-5452a0369ae8.png)
 
 ### text
+![Vista de archivo en Linux](https://user-images.githubusercontent.com/100893800/203650578-de0b4a6d-3c80-4d2f-8a86-1077d268e2fe.png)
 
 ### text
+![Terminal Linux](https://user-images.githubusercontent.com/100893800/203650599-dca2ec9d-cf7a-47d5-8031-afb3c48c0dd0.png)
+
 ## Actividad 1.2
+
+### text
+![Prueba termina l](https://user-images.githubusercontent.com/100893800/203650637-2123e0b7-194f-4c7e-9ea3-9f19ff208cc5.png)
+
+### text
+![CArga del archivo ](https://user-images.githubusercontent.com/100893800/203650755-76b9b8c0-1ff4-432a-a2dd-65c74d56cc93.png)
+
+### text
+![Prorgrama en el entorno de Linux](https://user-images.githubusercontent.com/100893800/203650776-1b410d34-f83e-4aea-bf83-44905692a15a.png)
+
+### text
+
+![Prueba en Linux](https://user-images.githubusercontent.com/100893800/203650802-d9b29a44-d8bb-4a96-a5f4-ae814a735189.png)
+
 
 ## Actividad 2.1
 
+### text
+![Prueba en terminal ](https://user-images.githubusercontent.com/100893800/203650856-859e4c9d-ff9c-4dbd-bade-1d9bffc5e913.png)
+
+### text
+![Carga de archivos correspondientes](https://user-images.githubusercontent.com/100893800/203650876-0366a015-d78d-4a11-a9be-6da78924f1ff.png)
+
+### text
+
+### text
+
+
 ## Actividad 2.2
 
+### text
+
+### text
+
+### text
+
+### text
 
 
