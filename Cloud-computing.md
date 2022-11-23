@@ -10,6 +10,12 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ### text
 ![paso1](https://user-images.githubusercontent.com/100893800/203648897-8b1017ef-c52f-47dc-a534-cfe5b8667445.png)
 ### text
+![Paso 2](https://user-images.githubusercontent.com/100893800/203649224-e075b98f-9dae-4c4f-845e-6016f3f29ffa.png)
+### text
+![Pagina de Google cloud](https://user-images.githubusercontent.com/100893800/203649420-504ef6e3-4565-469b-be81-d6783a0d4290.png)
+### text
+
+### text
 
 ### text
 
