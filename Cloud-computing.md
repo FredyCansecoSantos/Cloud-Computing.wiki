@@ -95,8 +95,10 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ## Actividad 2.2
 
 ### Primeramente se ejecutó el archivo fuente original para conocer tiempo que le tomó a la computadora principal el realizar el efecto de desenfoque a dos imágenes diferentes para posteriormente convertirlas en gif. El tiempo total fue de . . .
+![terminal prueba ](https://user-images.githubusercontent.com/100893800/203852360-e3bbb0d4-9441-42fe-920a-f915c7fa139a.png)
 
 ### Posteriormente procedemos a cargar las imágenes BMP utlizadas correspondientes, así como el archivo fuente dentro de nuestra computadora virtual.
+![carga de archivos ](https://user-images.githubusercontent.com/100893800/203852388-c4ae48a0-5684-44c4-9896-448c4c9dcc8d.png)
 
 ### Una vez cargado el archivo procedemos a ejecutarlo y vemos que el tiempo total para procesar las imágenes fue de 64.497 segundos.
 
