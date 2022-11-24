@@ -100,9 +100,9 @@ La definición de cloud computing es ofrecer servicios a través de la conectivi
 ### Posteriormente procedemos a cargar las imágenes BMP utlizadas correspondientes, así como el archivo fuente dentro de nuestra computadora virtual.
 ![carga de archivos ](https://user-images.githubusercontent.com/100893800/203852388-c4ae48a0-5684-44c4-9896-448c4c9dcc8d.png)
 
-### Una vez cargado el archivo procedemos a ejecutarlo y vemos que el tiempo total para procesar las imágenes fue de 64.497 segundos.
+### Una vez cargado el archivo procedemos a ejecutarlo y vemos que el tiempo total para procesar las imágenes fue de 1468 segundos.
+![Prueba en Linux ](https://user-images.githubusercontent.com/100893800/203857180-a59a55c3-b9c0-4b11-8f39-61ed562770c1.png)
 
 ### Se utilizaron las mismas imágenes para ambas pruebas.
 
-## Conclusiones
 
